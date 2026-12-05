@@ -1,0 +1,364 @@
+[
+  {
+    "id": "razorpay", "name": "Razorpay", "domain": "razorpay.com", "city": "Bengaluru", "founded": 2014,
+    "stage": "Late", "sectors": ["fintech", "payments", "b2b saas"], "techTags": ["backend", "go", "php", "distributed systems", "payments"],
+    "oneLiner": "Payments and banking infrastructure for Indian businesses.",
+    "whyWorkHere": "Engineering-led culture at real scale; YC alum that hires early-career engineers.",
+    "founders": [
+      { "id": "harshil-mathur", "name": "Harshil Mathur", "role": "Co-founder & CEO", "education": ["IIT Roorkee"], "pastCompanies": ["Schlumberger"], "location": "Bengaluru", "bio": "Co-founded Razorpay after IIT Roorkee and a stint at Schlumberger; took it through Y Combinator." },
+      { "id": "shashank-kumar", "name": "Shashank Kumar", "role": "Co-founder & MD", "education": ["IIT Roorkee"], "pastCompanies": ["Microsoft"], "location": "Bengaluru", "bio": "IIT Roorkee batchmate of Harshil; worked at Microsoft before co-founding Razorpay." }
+    ]
+  },
+  {
+    "id": "zerodha", "name": "Zerodha", "domain": "zerodha.com", "city": "Bengaluru", "founded": 2010,
+    "stage": "Late", "sectors": ["fintech", "investing", "consumer"], "techTags": ["backend", "go", "python", "open source", "frontend"],
+    "oneLiner": "India's largest stockbroker by active clients; bootstrapped and profitable.",
+    "whyWorkHere": "Small, high-ownership tech team; strong open-source and FOSS ethos.",
+    "founders": [
+      { "id": "nithin-kamath", "name": "Nithin Kamath", "role": "Founder & CEO", "education": [], "pastCompanies": [], "location": "Bengaluru", "bio": "Trader-turned-founder who built Zerodha without outside funding; vocal about frugal, profitable growth." },
+      { "id": "nikhil-kamath", "name": "Nikhil Kamath", "role": "Co-founder", "education": [], "pastCompanies": ["True Beacon"], "location": "Bengaluru", "bio": "Co-founded Zerodha; also runs True Beacon and Gruhas, and hosts the WTF podcast." }
+    ]
+  },
+  {
+    "id": "cred", "name": "CRED", "domain": "cred.club", "city": "Bengaluru", "founded": 2018,
+    "stage": "Late", "sectors": ["fintech", "consumer"], "techTags": ["android", "ios", "design", "backend", "product"],
+    "oneLiner": "Members-only rewards and payments app for creditworthy Indians.",
+    "whyWorkHere": "Known for design and product craft; high talent density.",
+    "founders": [
+      { "id": "kunal-shah", "name": "Kunal Shah", "role": "Founder & CEO", "education": ["Wilson College"], "pastCompanies": ["FreeCharge"], "location": "Bengaluru", "bio": "Philosophy graduate from Wilson College; founded FreeCharge (acquired by Snapdeal) before starting CRED." }
+    ]
+  },
+  {
+    "id": "zepto", "name": "Zepto", "domain": "zeptonow.com", "city": "Mumbai", "founded": 2021,
+    "stage": "Late", "sectors": ["quick commerce", "consumer", "logistics"], "techTags": ["backend", "data science", "operations", "android"],
+    "oneLiner": "10-minute grocery delivery from dark stores across Indian cities.",
+    "whyWorkHere": "Young founders, extreme speed of execution, lots of ownership early.",
+    "founders": [
+      { "id": "aadit-palicha", "name": "Aadit Palicha", "role": "Co-founder & CEO", "education": ["Stanford University"], "pastCompanies": ["KiranaKart"], "location": "Mumbai", "bio": "Left Stanford to build KiranaKart, which became Zepto; Y Combinator alum." },
+      { "id": "kaivalya-vohra", "name": "Kaivalya Vohra", "role": "Co-founder & CTO", "education": ["Stanford University"], "pastCompanies": ["KiranaKart"], "location": "Mumbai", "bio": "Stanford dropout who co-founded Zepto with Aadit and leads technology." }
+    ]
+  },
+  {
+    "id": "swiggy", "name": "Swiggy", "domain": "swiggy.in", "city": "Bengaluru", "founded": 2014,
+    "stage": "Listed", "sectors": ["food delivery", "quick commerce", "consumer", "logistics"], "techTags": ["backend", "data science", "android", "ml"],
+    "oneLiner": "Food delivery and Instamart quick commerce across India.",
+    "whyWorkHere": "Large-scale logistics and ML problems; strong engineering blog.",
+    "founders": [
+      { "id": "sriharsha-majety", "name": "Sriharsha Majety", "role": "Co-founder & CEO", "education": ["BITS Pilani", "IIM Calcutta"], "pastCompanies": ["Bundl"], "location": "Bengaluru", "bio": "BITS Pilani and IIM Calcutta alum; pivoted Bundl into Swiggy." },
+      { "id": "nandan-reddy", "name": "Nandan Reddy", "role": "Co-founder", "education": ["BITS Pilani"], "pastCompanies": ["Bundl"], "location": "Bengaluru", "bio": "BITS Pilani alum; co-founded Bundl and then Swiggy with Sriharsha." }
+    ]
+  },
+  {
+    "id": "zomato", "name": "Zomato (Eternal)", "domain": "zomato.com", "city": "Gurugram", "founded": 2008,
+    "stage": "Listed", "sectors": ["food delivery", "quick commerce", "consumer"], "techTags": ["backend", "android", "data science", "product"],
+    "oneLiner": "Food delivery, Blinkit, District and Hyperpure under the Eternal group.",
+    "whyWorkHere": "Founder-led, fast product cycles, many internal 0-to-1 bets.",
+    "founders": [
+      { "id": "deepinder-goyal", "name": "Deepinder Goyal", "role": "Founder", "education": ["IIT Delhi"], "pastCompanies": ["Bain & Company"], "location": "Gurugram", "bio": "IIT Delhi graduate who started Foodiebay (later Zomato) while at Bain & Company." }
+    ]
+  },
+  {
+    "id": "blinkit", "name": "Blinkit", "domain": "blinkit.com", "city": "Gurugram", "founded": 2013,
+    "stage": "Listed", "sectors": ["quick commerce", "consumer", "logistics"], "techTags": ["backend", "operations", "data science"],
+    "oneLiner": "Quick commerce delivering groceries and more in minutes (part of Eternal).",
+    "whyWorkHere": "Operations-heavy tech; dense problems in routing, inventory and forecasting.",
+    "founders": [
+      { "id": "albinder-dhindsa", "name": "Albinder Dhindsa", "role": "Co-founder & CEO", "education": ["IIT Delhi", "Columbia University"], "pastCompanies": ["Zomato", "Uber"], "location": "Gurugram", "bio": "IIT Delhi and Columbia Business School alum; worked at Zomato and Uber before founding Grofers, now Blinkit." }
+    ]
+  },
+  {
+    "id": "meesho", "name": "Meesho", "domain": "meesho.com", "city": "Bengaluru", "founded": 2015,
+    "stage": "Listed", "sectors": ["e-commerce", "consumer", "bharat"], "techTags": ["backend", "ml", "data science", "android"],
+    "oneLiner": "Low-cost e-commerce marketplace for Bharat's sellers and shoppers.",
+    "whyWorkHere": "Building for the next 500M internet users; strong ML and cost-efficiency focus.",
+    "founders": [
+      { "id": "vidit-aatrey", "name": "Vidit Aatrey", "role": "Co-founder & CEO", "education": ["IIT Delhi"], "pastCompanies": ["ITC", "InMobi"], "location": "Bengaluru", "bio": "IIT Delhi alum; worked at ITC and InMobi before co-founding Meesho." },
+      { "id": "sanjeev-barnwal", "name": "Sanjeev Barnwal", "role": "Co-founder & CTO", "education": ["IIT Delhi"], "pastCompanies": ["Sony"], "location": "Bengaluru", "bio": "IIT Delhi alum; worked at Sony in Japan before co-founding Meesho." }
+    ]
+  },
+  {
+    "id": "groww", "name": "Groww", "domain": "groww.in", "city": "Bengaluru", "founded": 2016,
+    "stage": "Listed", "sectors": ["fintech", "investing", "consumer"], "techTags": ["backend", "android", "frontend", "data science"],
+    "oneLiner": "Investing app for stocks, mutual funds and more for first-time investors.",
+    "whyWorkHere": "Ex-Flipkart founding team; simple consumer UX at massive scale.",
+    "founders": [
+      { "id": "lalit-keshre", "name": "Lalit Keshre", "role": "Co-founder & CEO", "education": ["IIT Bombay"], "pastCompanies": ["Flipkart"], "location": "Bengaluru", "bio": "IIT Bombay alum and early Flipkart product leader before co-founding Groww." },
+      { "id": "harsh-jain-groww", "name": "Harsh Jain", "role": "Co-founder & COO", "education": ["IIT Delhi"], "pastCompanies": ["Flipkart"], "location": "Bengaluru", "bio": "IIT Delhi alum; worked at Flipkart before co-founding Groww." },
+      { "id": "ishan-bansal", "name": "Ishan Bansal", "role": "Co-founder", "education": ["BITS Pilani"], "pastCompanies": ["Flipkart"], "location": "Bengaluru", "bio": "BITS Pilani alum; ex-Flipkart, co-founded Groww and leads finance." },
+      { "id": "neeraj-singh", "name": "Neeraj Singh", "role": "Co-founder & CTO", "education": [], "pastCompanies": ["Flipkart"], "location": "Bengaluru", "bio": "Ex-Flipkart engineer; co-founded Groww and leads engineering." }
+    ]
+  },
+  {
+    "id": "urban-company", "name": "Urban Company", "domain": "urbancompany.com", "city": "Gurugram", "founded": 2014,
+    "stage": "Listed", "sectors": ["marketplace", "consumer", "services"], "techTags": ["backend", "product", "data science", "android"],
+    "oneLiner": "Marketplace for at-home services with trained professionals.",
+    "whyWorkHere": "Thoughtful, consulting-sharp founders; strong product management culture.",
+    "founders": [
+      { "id": "abhiraj-bhal", "name": "Abhiraj Singh Bhal", "role": "Co-founder & CEO", "education": ["IIT Kanpur", "IIM Ahmedabad"], "pastCompanies": ["BCG"], "location": "Gurugram", "bio": "IIT Kanpur and IIM Ahmedabad alum; consultant at BCG before co-founding Urban Company." },
+      { "id": "varun-khaitan", "name": "Varun Khaitan", "role": "Co-founder", "education": ["IIT Kanpur"], "pastCompanies": ["BCG", "Qualcomm"], "location": "Gurugram", "bio": "IIT Kanpur alum; worked at Qualcomm and BCG before co-founding Urban Company." },
+      { "id": "raghav-chandra", "name": "Raghav Chandra", "role": "Co-founder & CTO", "education": ["IIT Kanpur", "UC Berkeley"], "pastCompanies": ["Twitter"], "location": "Gurugram", "bio": "IIT Kanpur and UC Berkeley alum; engineer at Twitter before co-founding Urban Company." }
+    ]
+  },
+  {
+    "id": "postman", "name": "Postman", "domain": "postman.com", "city": "Bengaluru", "founded": 2014,
+    "stage": "Late", "sectors": ["devtools", "b2b saas", "api"], "techTags": ["javascript", "node", "frontend", "backend", "developer experience"],
+    "oneLiner": "The API platform used by tens of millions of developers.",
+    "whyWorkHere": "Global devtools product built out of India; deep engineering work.",
+    "founders": [
+      { "id": "abhinav-asthana", "name": "Abhinav Asthana", "role": "Co-founder & CEO", "education": ["BITS Pilani"], "pastCompanies": ["Yahoo"], "location": "San Francisco / Bengaluru", "bio": "BITS Pilani alum; built Postman as a side project while at Yahoo." },
+      { "id": "ankit-sobti", "name": "Ankit Sobti", "role": "Co-founder & CTO", "education": ["BITS Pilani"], "pastCompanies": ["Yahoo"], "location": "Bengaluru", "bio": "BITS Pilani alum and ex-Yahoo engineer; co-founded Postman." },
+      { "id": "abhijit-kane", "name": "Abhijit Kane", "role": "Co-founder", "education": ["BITS Pilani"], "pastCompanies": ["Yahoo"], "location": "Bengaluru", "bio": "BITS Pilani alum and ex-Yahoo engineer; co-founded Postman." }
+    ]
+  },
+  {
+    "id": "browserstack", "name": "BrowserStack", "domain": "browserstack.com", "city": "Mumbai", "founded": 2011,
+    "stage": "Late", "sectors": ["devtools", "b2b saas", "testing"], "techTags": ["backend", "infrastructure", "javascript", "devops"],
+    "oneLiner": "Cloud testing platform for web and mobile apps on real devices.",
+    "whyWorkHere": "Bootstrapped to scale; infrastructure-heavy engineering.",
+    "founders": [
+      { "id": "ritesh-arora", "name": "Ritesh Arora", "role": "Co-founder & CEO", "education": ["IIT Bombay"], "pastCompanies": [], "location": "Mumbai", "bio": "IIT Bombay alum who co-founded BrowserStack." },
+      { "id": "nakul-aggarwal", "name": "Nakul Aggarwal", "role": "Co-founder & CTO", "education": ["IIT Bombay"], "pastCompanies": [], "location": "Mumbai", "bio": "IIT Bombay alum who co-founded BrowserStack and leads engineering." }
+    ]
+  },
+  {
+    "id": "freshworks", "name": "Freshworks", "domain": "freshworks.com", "city": "Chennai", "founded": 2010,
+    "stage": "Listed", "sectors": ["b2b saas", "crm", "customer support"], "techTags": ["ruby", "backend", "frontend", "ai"],
+    "oneLiner": "Customer service and IT software (Freshdesk, Freshservice); NASDAQ-listed.",
+    "whyWorkHere": "Proof that global SaaS can be built from Chennai.",
+    "founders": [
+      { "id": "girish-mathrubootham", "name": "Girish Mathrubootham", "role": "Founder", "education": [], "pastCompanies": ["Zoho"], "location": "Chennai", "bio": "Left a product role at Zoho to start Freshdesk, which became Freshworks; also backs founders via Together Fund." }
+    ]
+  },
+  {
+    "id": "zoho", "name": "Zoho", "domain": "zoho.com", "city": "Chennai", "founded": 1996,
+    "stage": "Late", "sectors": ["b2b saas", "productivity", "crm"], "techTags": ["java", "backend", "frontend", "compilers"],
+    "oneLiner": "Bootstrapped suite of 50+ business apps, built largely in India.",
+    "whyWorkHere": "Long-term, product-first, deep tech stack ownership; rural offices.",
+    "founders": [
+      { "id": "sridhar-vembu", "name": "Sridhar Vembu", "role": "Co-founder & Chief Scientist", "education": ["IIT Madras", "Princeton University"], "pastCompanies": ["Qualcomm"], "location": "Tenkasi", "bio": "IIT Madras and Princeton PhD; worked at Qualcomm before co-founding Zoho." }
+    ]
+  },
+  {
+    "id": "sarvam", "name": "Sarvam AI", "domain": "sarvam.ai", "city": "Bengaluru", "founded": 2023,
+    "stage": "Early", "sectors": ["ai", "llm", "india stack"], "techTags": ["ml", "llm", "python", "speech", "research"],
+    "oneLiner": "Full-stack generative AI for India: Indic LLMs, speech and agents.",
+    "whyWorkHere": "Frontier AI work in Indian languages with a small, research-heavy team.",
+    "founders": [
+      { "id": "vivek-raghavan", "name": "Vivek Raghavan", "role": "Co-founder", "education": ["IIT Delhi", "Carnegie Mellon University"], "pastCompanies": ["UIDAI"], "location": "Bengaluru", "bio": "IIT Delhi and CMU PhD; long-time technology lead for Aadhaar (UIDAI) before co-founding Sarvam." },
+      { "id": "pratyush-kumar", "name": "Pratyush Kumar", "role": "Co-founder", "education": ["IIT Bombay", "ETH Zurich"], "pastCompanies": ["IBM Research", "Microsoft Research", "AI4Bharat"], "location": "Bengaluru", "bio": "IIT Bombay and ETH Zurich PhD; researcher at IBM and Microsoft Research and co-founder of AI4Bharat." }
+    ]
+  },
+  {
+    "id": "krutrim", "name": "Krutrim", "domain": "olakrutrim.com", "city": "Bengaluru", "founded": 2023,
+    "stage": "Early", "sectors": ["ai", "llm", "cloud"], "techTags": ["ml", "llm", "infrastructure", "gpu"],
+    "oneLiner": "Indian AI company building models and AI cloud infrastructure.",
+    "whyWorkHere": "Ambitious full-stack AI bet from a repeat founder.",
+    "founders": [
+      { "id": "bhavish-aggarwal", "name": "Bhavish Aggarwal", "role": "Founder", "education": ["IIT Bombay"], "pastCompanies": ["Microsoft Research", "Ola", "Ola Electric"], "location": "Bengaluru", "bio": "IIT Bombay alum and ex-Microsoft Research; founded Ola and Ola Electric before Krutrim." }
+    ]
+  },
+  {
+    "id": "ather", "name": "Ather Energy", "domain": "atherenergy.com", "city": "Bengaluru", "founded": 2013,
+    "stage": "Listed", "sectors": ["ev", "hardware", "climate"], "techTags": ["embedded", "hardware", "android", "iot", "backend"],
+    "oneLiner": "Smart electric scooters and the Ather Grid charging network.",
+    "whyWorkHere": "Rare full-stack hardware + software company built from India.",
+    "founders": [
+      { "id": "tarun-mehta", "name": "Tarun Mehta", "role": "Co-founder & CEO", "education": ["IIT Madras"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Madras alum; incubated Ather at IIT Madras with Swapnil Jain." },
+      { "id": "swapnil-jain", "name": "Swapnil Jain", "role": "Co-founder & CTO", "education": ["IIT Madras"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Madras alum; co-founded Ather and leads technology." }
+    ]
+  },
+  {
+    "id": "lenskart", "name": "Lenskart", "domain": "lenskart.com", "city": "Gurugram", "founded": 2010,
+    "stage": "Listed", "sectors": ["d2c", "retail", "consumer", "health"], "techTags": ["backend", "computer vision", "android", "supply chain"],
+    "oneLiner": "Omnichannel eyewear brand with its own manufacturing.",
+    "whyWorkHere": "Tech-driven retail, from 3D try-on to automated factories.",
+    "founders": [
+      { "id": "peyush-bansal", "name": "Peyush Bansal", "role": "Co-founder & CEO", "education": ["McGill University", "IIM Bangalore"], "pastCompanies": ["Microsoft"], "location": "Gurugram", "bio": "McGill graduate and ex-Microsoft program manager who returned to India to found Lenskart." }
+    ]
+  },
+  {
+    "id": "unacademy", "name": "Unacademy", "domain": "unacademy.com", "city": "Bengaluru", "founded": 2015,
+    "stage": "Late", "sectors": ["edtech", "consumer"], "techTags": ["frontend", "android", "video", "backend"],
+    "oneLiner": "Online learning platform for competitive exam preparation.",
+    "whyWorkHere": "Consumer product at scale with a young, founder-led team.",
+    "founders": [
+      { "id": "gaurav-munjal", "name": "Gaurav Munjal", "role": "Co-founder & CEO", "education": [], "pastCompanies": ["Flatchat"], "location": "Bengaluru", "bio": "Started Unacademy as a YouTube channel; earlier built Flatchat (acquired by Commonfloor)." },
+      { "id": "roman-saini", "name": "Roman Saini", "role": "Co-founder", "education": ["AIIMS Delhi"], "pastCompanies": [], "location": "Bengaluru", "bio": "Doctor from AIIMS Delhi who cleared the civil services exam, then left to co-found Unacademy." }
+    ]
+  },
+  {
+    "id": "physicswallah", "name": "PhysicsWallah", "domain": "pw.live", "city": "Noida", "founded": 2020,
+    "stage": "Listed", "sectors": ["edtech", "consumer", "bharat"], "techTags": ["android", "video", "backend", "frontend"],
+    "oneLiner": "Affordable test-prep for JEE, NEET and more, online and offline.",
+    "whyWorkHere": "Profitable edtech for Bharat; huge engaged audience.",
+    "founders": [
+      { "id": "alakh-pandey", "name": "Alakh Pandey", "role": "Founder & CEO", "education": ["HBTU Kanpur"], "pastCompanies": [], "location": "Noida", "bio": "Left engineering at HBTI Kanpur to teach physics on YouTube; turned the channel into PhysicsWallah." }
+    ]
+  },
+  {
+    "id": "slice", "name": "slice", "domain": "sliceit.com", "city": "Bengaluru", "founded": 2016,
+    "stage": "Growth", "sectors": ["fintech", "consumer", "banking"], "techTags": ["android", "backend", "design", "risk"],
+    "oneLiner": "Consumer payments and banking for young Indians.",
+    "whyWorkHere": "Young-user fintech with a design-first product team.",
+    "founders": [
+      { "id": "rajan-bajaj", "name": "Rajan Bajaj", "role": "Founder & CEO", "education": ["IIT Kharagpur"], "pastCompanies": ["Flipkart"], "location": "Bengaluru", "bio": "IIT Kharagpur alum and ex-Flipkart; founded slice." }
+    ]
+  },
+  {
+    "id": "jupiter", "name": "Jupiter", "domain": "jupiter.money", "city": "Mumbai", "founded": 2019,
+    "stage": "Growth", "sectors": ["fintech", "consumer", "banking"], "techTags": ["android", "ios", "backend", "design"],
+    "oneLiner": "Money app for everyday banking, payments and credit.",
+    "whyWorkHere": "Repeat fintech founder; consumer product craft.",
+    "founders": [
+      { "id": "jitendra-gupta", "name": "Jitendra Gupta", "role": "Founder & CEO", "education": [], "pastCompanies": ["Citrus Pay", "PayU"], "location": "Mumbai", "bio": "Founded Citrus Pay (acquired by PayU) and led PayU India before starting Jupiter." }
+    ]
+  },
+  {
+    "id": "fi", "name": "Fi Money", "domain": "fi.money", "city": "Bengaluru", "founded": 2019,
+    "stage": "Growth", "sectors": ["fintech", "consumer", "banking"], "techTags": ["android", "go", "backend", "design"],
+    "oneLiner": "Money-management app with smart savings for salaried millennials.",
+    "whyWorkHere": "Ex-Google founders; strong engineering bar.",
+    "founders": [
+      { "id": "sujith-narayanan", "name": "Sujith Narayanan", "role": "Co-founder & CEO", "education": [], "pastCompanies": ["Google"], "location": "Bengaluru", "bio": "Worked on Google Pay before co-founding epiFi, the company behind Fi." },
+      { "id": "sumit-gwalani", "name": "Sumit Gwalani", "role": "Co-founder", "education": [], "pastCompanies": ["Google"], "location": "Bengaluru", "bio": "Ex-Google product leader who co-founded epiFi." }
+    ]
+  },
+  {
+    "id": "rapido", "name": "Rapido", "domain": "rapido.bike", "city": "Bengaluru", "founded": 2015,
+    "stage": "Late", "sectors": ["mobility", "consumer", "logistics"], "techTags": ["backend", "android", "data science", "maps"],
+    "oneLiner": "Bike-taxi, auto and cab rides across hundreds of Indian cities.",
+    "whyWorkHere": "Hard marketplace problems, built frugally for Tier-2 and Tier-3 India.",
+    "founders": [
+      { "id": "aravind-sanka", "name": "Aravind Sanka", "role": "Co-founder", "education": ["IIT Kharagpur"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Kharagpur alum who co-founded Rapido after earlier startup attempts." },
+      { "id": "pavan-guntupalli", "name": "Pavan Guntupalli", "role": "Co-founder", "education": ["IIT Kharagpur"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Kharagpur alum and Rapido co-founder." }
+    ]
+  },
+  {
+    "id": "cultfit", "name": "Cult.fit", "domain": "cult.fit", "city": "Bengaluru", "founded": 2016,
+    "stage": "Late", "sectors": ["health", "fitness", "consumer"], "techTags": ["android", "backend", "product", "video"],
+    "oneLiner": "Gyms, group workouts and digital fitness across India.",
+    "whyWorkHere": "Second-time founders from Myntra and Flipkart; online + offline product.",
+    "founders": [
+      { "id": "mukesh-bansal", "name": "Mukesh Bansal", "role": "Co-founder", "education": ["IIT Kanpur"], "pastCompanies": ["Myntra", "Flipkart"], "location": "Bengaluru", "bio": "IIT Kanpur alum who founded Myntra (acquired by Flipkart) before co-founding Cult.fit." },
+      { "id": "ankit-nagori", "name": "Ankit Nagori", "role": "Co-founder", "education": [], "pastCompanies": ["Flipkart"], "location": "Bengaluru", "bio": "Early Flipkart executive who co-founded Cult.fit and later Curefoods." }
+    ]
+  },
+  {
+    "id": "khatabook", "name": "Khatabook", "domain": "khatabook.com", "city": "Bengaluru", "founded": 2018,
+    "stage": "Growth", "sectors": ["fintech", "smb", "bharat"], "techTags": ["android", "backend", "offline-first"],
+    "oneLiner": "Digital ledger and business apps for India's small merchants.",
+    "whyWorkHere": "Building for Bharat's SMBs; mobile-first, low-bandwidth engineering.",
+    "founders": [
+      { "id": "ravish-naresh", "name": "Ravish Naresh", "role": "Co-founder & CEO", "education": ["IIT Kharagpur"], "pastCompanies": ["Housing.com"], "location": "Bengaluru", "bio": "IIT Kharagpur alum and Housing.com co-founder before starting Khatabook." }
+    ]
+  },
+  {
+    "id": "nykaa", "name": "Nykaa", "domain": "nykaa.com", "city": "Mumbai", "founded": 2012,
+    "stage": "Listed", "sectors": ["e-commerce", "beauty", "consumer", "d2c"], "techTags": ["backend", "frontend", "data science"],
+    "oneLiner": "Beauty and fashion e-commerce with its own brands and stores.",
+    "whyWorkHere": "Profitable consumer internet company with a founder from finance.",
+    "founders": [
+      { "id": "falguni-nayar", "name": "Falguni Nayar", "role": "Founder & CEO", "education": ["IIM Ahmedabad"], "pastCompanies": ["Kotak Mahindra"], "location": "Mumbai", "bio": "IIM Ahmedabad alum and former MD at Kotak Mahindra Capital who founded Nykaa at 50." }
+    ]
+  },
+  {
+    "id": "sugar", "name": "SUGAR Cosmetics", "domain": "sugarcosmetics.com", "city": "Mumbai", "founded": 2015,
+    "stage": "Growth", "sectors": ["d2c", "beauty", "consumer"], "techTags": ["frontend", "growth", "data science"],
+    "oneLiner": "Digital-first cosmetics brand with an omnichannel presence.",
+    "whyWorkHere": "D2C playbook from founders with engineering and IIM backgrounds.",
+    "founders": [
+      { "id": "vineeta-singh", "name": "Vineeta Singh", "role": "Co-founder & CEO", "education": ["IIT Madras", "IIM Ahmedabad"], "pastCompanies": ["Fab Bag"], "location": "Mumbai", "bio": "IIT Madras and IIM Ahmedabad alum; ran Fab Bag before co-founding SUGAR." },
+      { "id": "kaushik-mukherjee", "name": "Kaushik Mukherjee", "role": "Co-founder & COO", "education": ["IIM Ahmedabad"], "pastCompanies": ["Fab Bag"], "location": "Mumbai", "bio": "IIM Ahmedabad alum; co-founded Fab Bag and then SUGAR with Vineeta." }
+    ]
+  },
+  {
+    "id": "inmobi", "name": "InMobi", "domain": "inmobi.com", "city": "Bengaluru", "founded": 2007,
+    "stage": "Late", "sectors": ["adtech", "ai", "consumer"], "techTags": ["ml", "backend", "big data", "android"],
+    "oneLiner": "Mobile advertising and Glance lock-screen platform.",
+    "whyWorkHere": "India's first unicorn; large-scale ML and data infrastructure.",
+    "founders": [
+      { "id": "naveen-tewari", "name": "Naveen Tewari", "role": "Founder & CEO", "education": ["IIT Kanpur", "Harvard Business School"], "pastCompanies": ["McKinsey"], "location": "Bengaluru", "bio": "IIT Kanpur and Harvard Business School alum; worked at McKinsey before founding InMobi." }
+    ]
+  },
+  {
+    "id": "phonepe", "name": "PhonePe", "domain": "phonepe.com", "city": "Bengaluru", "founded": 2015,
+    "stage": "Late", "sectors": ["fintech", "payments", "consumer"], "techTags": ["backend", "java", "android", "distributed systems"],
+    "oneLiner": "India's largest UPI app, plus insurance, investing and commerce.",
+    "whyWorkHere": "Payments at population scale; very high reliability bar.",
+    "founders": [
+      { "id": "sameer-nigam", "name": "Sameer Nigam", "role": "Co-founder & CEO", "education": ["Wharton"], "pastCompanies": ["Flipkart"], "location": "Bengaluru", "bio": "Wharton MBA and ex-Flipkart executive who co-founded PhonePe." },
+      { "id": "rahul-chari", "name": "Rahul Chari", "role": "Co-founder & CTO", "education": ["IIT Bombay"], "pastCompanies": ["Flipkart"], "location": "Bengaluru", "bio": "IIT Bombay alum and ex-Flipkart engineering leader; co-founded PhonePe." }
+    ]
+  },
+  {
+    "id": "sharechat", "name": "ShareChat", "domain": "sharechat.com", "city": "Bengaluru", "founded": 2015,
+    "stage": "Late", "sectors": ["social", "consumer", "bharat", "ai"], "techTags": ["ml", "recommendation systems", "android", "backend"],
+    "oneLiner": "Indian-language social media (ShareChat and Moj).",
+    "whyWorkHere": "Recommendation systems at scale in 15+ Indian languages.",
+    "founders": [
+      { "id": "ankush-sachdeva", "name": "Ankush Sachdeva", "role": "Co-founder & CEO", "education": ["IIT Kanpur"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Kanpur alum who co-founded ShareChat with two batchmates." },
+      { "id": "bhanu-singh", "name": "Bhanu Pratap Singh", "role": "Co-founder", "education": ["IIT Kanpur"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Kanpur alum and ShareChat co-founder." },
+      { "id": "farid-ahsan", "name": "Farid Ahsan", "role": "Co-founder", "education": ["IIT Kanpur"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Kanpur alum and ShareChat co-founder." }
+    ]
+  },
+  {
+    "id": "zetwerk", "name": "Zetwerk", "domain": "zetwerk.com", "city": "Bengaluru", "founded": 2018,
+    "stage": "Late", "sectors": ["manufacturing", "b2b", "supply chain"], "techTags": ["backend", "operations", "supply chain"],
+    "oneLiner": "Manufacturing marketplace and contract manufacturing at scale.",
+    "whyWorkHere": "Unsexy, huge industrial problems with a fast-growing team.",
+    "founders": [
+      { "id": "amrit-acharya", "name": "Amrit Acharya", "role": "Co-founder & CEO", "education": ["IIT Madras"], "pastCompanies": ["ITC"], "location": "Bengaluru", "bio": "IIT Madras alum; worked at ITC before co-founding Zetwerk." },
+      { "id": "srinath-ramakrishnan", "name": "Srinath Ramakrishnan", "role": "Co-founder", "education": ["IIT Madras"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Madras alum and Zetwerk co-founder." }
+    ]
+  },
+  {
+    "id": "practo", "name": "Practo", "domain": "practo.com", "city": "Bengaluru", "founded": 2008,
+    "stage": "Late", "sectors": ["health", "healthtech", "consumer"], "techTags": ["backend", "android", "frontend"],
+    "oneLiner": "Doctor discovery, appointments and clinic software.",
+    "whyWorkHere": "Healthtech pioneers; founders built it straight out of college.",
+    "founders": [
+      { "id": "shashank-nd", "name": "Shashank ND", "role": "Co-founder & CEO", "education": ["NIT Surathkal"], "pastCompanies": [], "location": "Bengaluru", "bio": "NIT Surathkal alum who started Practo while in college." },
+      { "id": "abhinav-lal", "name": "Abhinav Lal", "role": "Co-founder", "education": ["NIT Surathkal"], "pastCompanies": [], "location": "Bengaluru", "bio": "NIT Surathkal alum and Practo co-founder." }
+    ]
+  },
+  {
+    "id": "atlan", "name": "Atlan", "domain": "atlan.com", "city": "Delhi", "founded": 2019,
+    "stage": "Growth", "sectors": ["b2b saas", "data", "ai"], "techTags": ["data engineering", "backend", "frontend", "ai"],
+    "oneLiner": "Active metadata and data catalog platform for modern data teams.",
+    "whyWorkHere": "Global B2B SaaS from India with a strong remote culture.",
+    "founders": [
+      { "id": "prukalpa-sankar", "name": "Prukalpa Sankar", "role": "Co-founder", "education": ["Nanyang Technological University"], "pastCompanies": ["SocialCops"], "location": "Delhi", "bio": "NTU Singapore alum; co-founded SocialCops before Atlan." },
+      { "id": "varun-banka", "name": "Varun Banka", "role": "Co-founder", "education": [], "pastCompanies": ["SocialCops"], "location": "Delhi", "bio": "Co-founded SocialCops and then Atlan with Prukalpa." }
+    ]
+  },
+  {
+    "id": "hasura", "name": "Hasura", "domain": "hasura.io", "city": "Bengaluru", "founded": 2017,
+    "stage": "Growth", "sectors": ["devtools", "b2b saas", "api", "open source"], "techTags": ["haskell", "rust", "graphql", "backend", "open source"],
+    "oneLiner": "Open-source data API platform (instant GraphQL on your databases).",
+    "whyWorkHere": "Serious open-source engineering (Haskell, Rust) out of India.",
+    "founders": [
+      { "id": "tanmai-gopal", "name": "Tanmai Gopal", "role": "Co-founder & CEO", "education": ["IIT Madras"], "pastCompanies": [], "location": "Bengaluru", "bio": "IIT Madras alum who co-founded Hasura." },
+      { "id": "rajoshi-ghosh", "name": "Rajoshi Ghosh", "role": "Co-founder", "education": [], "pastCompanies": [], "location": "Bengaluru", "bio": "Co-founded Hasura with Tanmai Gopal." }
+    ]
+  },
+  {
+    "id": "rebel-foods", "name": "Rebel Foods", "domain": "rebelfoods.com", "city": "Mumbai", "founded": 2011,
+    "stage": "Late", "sectors": ["food", "cloud kitchens", "consumer"], "techTags": ["backend", "operations", "data science"],
+    "oneLiner": "World's largest internet restaurant company (Faasos, Behrouz, Oven Story).",
+    "whyWorkHere": "Ops + tech playbook for multi-brand cloud kitchens.",
+    "founders": [
+      { "id": "jaydeep-barman", "name": "Jaydeep Barman", "role": "Co-founder", "education": ["INSEAD"], "pastCompanies": ["McKinsey"], "location": "Mumbai", "bio": "INSEAD alum and ex-McKinsey consultant who co-founded Rebel Foods." },
+      { "id": "kallol-banerjee", "name": "Kallol Banerjee", "role": "Co-founder", "education": [], "pastCompanies": [], "location": "Mumbai", "bio": "Co-founded Rebel Foods with Jaydeep Barman." }
+    ]
+  },
+  {
+    "id": "honasa", "name": "Honasa Consumer (Mamaearth)", "domain": "mamaearth.in", "city": "Gurugram", "founded": 2016,
+    "stage": "Listed", "sectors": ["d2c", "beauty", "consumer"], "techTags": ["growth", "frontend", "data science"],
+    "oneLiner": "House of D2C personal-care brands including Mamaearth and The Derma Co.",
+    "whyWorkHere": "Fast D2C brand-building machine; growth and data heavy.",
+    "founders": [
+      { "id": "varun-alagh", "name": "Varun Alagh", "role": "Co-founder & CEO", "education": [], "pastCompanies": ["Hindustan Unilever", "Coca-Cola"], "location": "Gurugram", "bio": "FMCG veteran from Hindustan Unilever and Coca-Cola who co-founded Mamaearth." },
+      { "id": "ghazal-alagh", "name": "Ghazal Alagh", "role": "Co-founder", "education": [], "pastCompanies": [], "location": "Gurugram", "bio": "Co-founded Mamaearth with Varun Alagh; leads innovation." }
+    ]
+  }
+]
