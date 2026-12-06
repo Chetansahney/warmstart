@@ -5,12 +5,21 @@ import type { Draft, Profile, Ranked } from './types'
 
 const pick = <T,>(arr: T[], i: number) => arr[i % arr.length]
 const lowerFirst = (s: string) => (s ? s[0].toLowerCase() + s.slice(1) : s)
+// Lower-case the first word only when it's a common word or a past-tense verb
+// ("Final-year student…", "Designed a…"), never a name ("Masters of Science", "Google").
+const GENERIC = /^(final|first|second|third|fourth|pre-final|student|undergraduate|graduate|software|recent|aspiring|backend|frontend|full-stack|data|product|computer|engineering|a|an|the|currently|incoming)\b/i
+const softLower = (s: string) => {
+  const w = s.split(/\s/)[0] ?? ''
+  return GENERIC.test(w) || /^[A-Z][a-z]+ed$/.test(w) ? lowerFirst(s) : s
+}
 const trimDot = (s: string) => s.replace(/[.\s]+$/, '')
 
 const PRETTY: Record<string, string> = {
   go: 'Go', python: 'Python', java: 'Java', javascript: 'JavaScript', typescript: 'TypeScript', react: 'React', node: 'Node.js', ml: 'ML', llm: 'LLMs',
-  postgres: 'Postgres', android: 'Android', ios: 'iOS', php: 'PHP', ruby: 'Ruby', rust: 'Rust', haskell: 'Haskell', graphql: 'GraphQL', pytorch: 'PyTorch', docker: 'Docker',
+  postgres: 'Postgres', backend: 'backend systems', frontend: 'frontend', 'full stack': 'full-stack development', devops: 'DevOps', aws: 'AWS', gcp: 'GCP', kubernetes: 'Kubernetes', 'c++': 'C++', 'machine learning': 'machine learning', nlp: 'NLP', sql: 'SQL', kotlin: 'Kotlin', swift: 'Swift', flutter: 'Flutter', android: 'Android', ios: 'iOS', php: 'PHP', ruby: 'Ruby', rust: 'Rust', haskell: 'Haskell', graphql: 'GraphQL', pytorch: 'PyTorch', docker: 'Docker',
 }
+const SECTOR: Record<string, string> = { ai: 'AI', devtools: 'developer tools', 'b2b saas': 'B2B SaaS', ev: 'EVs', d2c: 'D2C brands', edtech: 'edtech', 'quick commerce': 'quick commerce', bharat: 'products for Bharat' }
+const sector = (x: string) => SECTOR[x] ?? x
 export const pretty = (list: string) => list.split(', ').map((x) => PRETTY[x] ?? x).join(', ')
 
 export function composeEmail(r: Ranked, me: Profile, variant = 0): Draft {
@@ -27,8 +36,8 @@ export function composeEmail(r: Ranked, me: Profile, variant = 0): Draft {
     case 'school':
       hook = pick(
         [
-          `Fellow ${top.label} person here. I've followed how you went from ${top.label} to building ${s.name}, and wanted to reach out directly.`,
-          `I'm currently at ${top.label} too, and seeing a ${top.label} alum build ${s.name} is a big part of why I'm writing.`,
+          `Fellow ${top.label} person here: I saw that you studied at ${top.label} before building ${s.name}, so I wanted to reach out directly.`,
+          `I'm from ${top.label} too, and seeing a ${top.label} alum build ${s.name} is a big part of why I'm writing.`,
         ],
         variant,
       )
@@ -62,8 +71,8 @@ export function composeEmail(r: Ranked, me: Profile, variant = 0): Draft {
     case 'sector':
       hook = pick(
         [
-          `I've been spending a lot of time on ${top.label}, and ${s.name} keeps coming up as the team doing it best.`,
-          `${top.label[0].toUpperCase() + top.label.slice(1)} is the space I want to build in, and ${s.name} is high on my list.`,
+          `I've been spending a lot of time on ${sector(top.label)}, and ${s.name} keeps coming up as the team doing it best.`,
+          `${sector(top.label)[0].toUpperCase() + sector(top.label).slice(1)} is the space I want to build in, and ${s.name} is high on my list.`,
         ],
         variant,
       )
@@ -75,9 +84,9 @@ export function composeEmail(r: Ranked, me: Profile, variant = 0): Draft {
   }
 
   // 2. Who I am — headline + one real achievement, verbatim from the CV.
-  const intro = me.headline ? `I'm ${myName}, ${lowerFirst(trimDot(me.headline))}.` : `I'm ${myName}.`
+  const intro = me.headline ? `I'm ${myName}, ${/^(a|an|the)\s/i.test(me.headline) ? '' : 'a '}${softLower(trimDot(me.headline))}.` : `I'm ${myName}.`
   const proof = me.projects[variant % Math.max(me.projects.length, 1)]
-  const proofLine = proof ? ` Most recently: ${lowerFirst(trimDot(proof))}.` : ''
+  const proofLine = proof ? ` Most recently: ${softLower(trimDot(proof))}.` : ''
   if (proof) facts.push(`Your work: ${proof}`)
 
   // 3. Why them — dataset fact about the company + skill overlap.
@@ -131,10 +140,15 @@ export function ungroundedTerms(text: string, r: Ranked, me: Profile): string[] 
   const WORD = String.raw`[A-Z][\w&'-]*(?:\.(?=\w)[\w&'-]+)*`
   const re = new RegExp(String.raw`(?<=[a-z,;:] )(${WORD}(?: ${WORD})*)|\b(\d[\d,]*(?:\.\d+)?\+?%?)`, 'g')
   for (const m of text.matchAll(re)) {
-    const term = (m[1] ?? m[2]).replace(/[.,]+$/, '')
-    if (!term || COMMON.has(term.toLowerCase()) || TEMPLATE_NUMBERS.has(term)) continue
-    const esc = term.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    if (!new RegExp(`(^|[^\\w])${esc}([^\\w]|$)`).test(corpus)) out.add(term)
+    // "Lenskart's" → "Lenskart"; contractions ("I've") are never claims.
+    const term = (m[1] ?? m[2]).replace(/[.,]+$/, '').replace(/['’]s$/, '')
+    if (!term || COMMON.has(term.toLowerCase()) || TEMPLATE_NUMBERS.has(term) || /^I['’](ve|d|ll|m)$/.test(term)) continue
+    const found = (t: string) => {
+      const esc = t.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      return new RegExp(`(^|[^\\w])${esc}([^\\w]|$)`).test(corpus)
+    }
+    // Accept a plural of a grounded term ("LLMs" when the record says "llm").
+    if (!found(term) && !(term.endsWith('s') && found(term.slice(0, -1)))) out.add(term)
   }
   return [...out]
 }

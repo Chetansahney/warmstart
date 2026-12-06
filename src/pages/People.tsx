@@ -35,7 +35,7 @@ export default function People() {
       <PageHeader
         step="Step 2"
         title={`People · ${ranked.length} ranked for you`}
-        subtitle={`Founders of ${STARTUPS.length} Indian startups, ranked by what they share with you. ${withConnection} share a school or employer with you.`}
+        subtitle={`Founders of ${STARTUPS.length} Indian startups, ranked by what they share with you. ${withConnection} ${withConnection === 1 ? "shares" : "share"} a school or employer with you.`}
         right={
           state.shortlist.length > 0 && (
             <button className="btn-primary" onClick={() => go(`/compose/${state.shortlist[0]}`)}>
