@@ -8,9 +8,10 @@ const lowerFirst = (s: string) => (s ? s[0].toLowerCase() + s.slice(1) : s)
 // Lower-case the first word only when it's a common word or a past-tense verb
 // ("Final-year student…", "Designed a…"), never a name ("Masters of Science", "Google").
 const GENERIC = /^(final|first|second|third|fourth|pre-final|student|undergraduate|graduate|software|recent|aspiring|backend|frontend|full-stack|data|product|computer|engineering|a|an|the|currently|incoming)\b/i
+const IRREGULAR = /^(Built|Led|Won|Ran|Wrote|Made|Grew|Taught|Drove|Took|Cut|Set|Began|Sold|Brought|Found|Spent|Held|Got|Gave|Won|Built)$/
 const softLower = (s: string) => {
   const w = s.split(/\s/)[0] ?? ''
-  return GENERIC.test(w) || /^[A-Z][a-z]+ed$/.test(w) ? lowerFirst(s) : s
+  return GENERIC.test(w) || /^[A-Z][a-z]+ed$/.test(w) || IRREGULAR.test(w) ? lowerFirst(s) : s
 }
 const trimDot = (s: string) => s.replace(/[.\s]+$/, '')
 
