@@ -10,13 +10,13 @@
 2. **Ranking:** score every person in a database by overlapping facts, and show *why*.
 3. **Writing:** turn the top overlaps into a short, true email, then let the user review, send and track it.
 
-**What I built.** Warmstart covers the full loop: add your background → ranked people → profile view → review and send (test mode) → pipeline. It sits on a hand-built database of 37 Indian startups and 66 founders.
+**What I built.** Warmstart covers the full loop: add your background → ranked people → profile view → review and send (test mode) → pipeline. It sits on a hand-built database of 39 Indian startups and 69 founders.
 
 **From a minimal brief to a product.** I used Mapped end to end and wrote down its flow (onboarding questions, the "what we read" panel, ranked people with a connection column, drafts, pipeline). Then I made three decisions before writing any code:
 
 - **Trust over magic.** Every ranking point and every sentence in an email must trace back to a fact the user can see. That made explainable scoring and template-grounded writing the default, with an LLM as an optional polish layer, not the source of truth.
 - **Frugal by architecture, not by cutting corners.** The whole app is a static site. CV parsing, ranking, email writing and even the LLM run in the browser. Hosting is free and the marginal cost per user is zero.
-- **Small, real data beats big, fake data.** 37 companies I'd actually want to work at, with founder facts I could stand behind, plus an email pipeline that I ran on all of them.
+- **Small, real data beats big, fake data.** 39 companies I'd actually want to work at, with founder facts I could stand behind, plus an email pipeline that I ran on all of them.
 
 ## Data sourcing
 
@@ -24,11 +24,13 @@
 
 **Rule for founder facts:** I only include a fact when it is widely and consistently reported. Otherwise I leave the field empty. A blank means "not confirmed", never "doesn't exist". A wrong "fellow alum" claim in a cold email is worse than none.
 
+**Fact-check pass.** After the first draft I checked every founder against web sources. It caught real errors, which is exactly why this step matters: one co-founder I had listed under IIT Kanpur actually studied at UC Berkeley, another was IIT Bombay rather than IIT Kharagpur, one had turned down IIT Bombay for Mumbai University, and two past employers had no support at all, so I removed them. It also caught companies that had changed: Fi wound down its consumer banking, Unacademy was acquired by upGrad, and some founders had moved on. I removed those (a cold email to a founder who has left the company bounces or goes nowhere) and added five early-stage AI startups whose founders I could verify.
+
 **How I chose them.** My criteria:
 - **Engineering culture:** product and tech are core, not a side function (Zerodha, Razorpay, Postman, Hasura, Zoho).
 - **Ownership for early hires:** places where an intern ships real things.
 - **Hard problems:** payments at population scale, Indic LLMs (Sarvam), EV hardware (Ather), logistics (Zepto, Blinkit).
-- **Spread:** across fintech, AI, devtools, SaaS, consumer, D2C, edtech, health and EV, and across stages: Early (2), Growth (7), Late and Listed (28). The list skews late-stage because founder information there is reliable. Early-stage founders are where cold email has the best odds, so growing that segment is the next step (see Limitations).
+- **Spread:** across fintech, AI, devtools, SaaS, consumer, D2C, edtech, health and EV, and across stages: Early (7), Growth (6), Late (14), Listed (12). Late-stage companies have the most reliable founder information, while early-stage founders (Composio, Smallest.ai, Bolna, Nurix AI, Atomicwork, Sarvam, Krutrim) are where a cold email has the best odds of a personal reply.
 
 **Scaling the database.** Sources that are legal and cheap at scale: YC and accelerator directories, Startup India / DPIIT listings, MCA21 company master data (director names are public), founders' own public pages, and job boards to detect hiring. Enrichment like education and employers would come from founders' public profiles with their consent, or from licensed data providers, not from scraping against a site's terms.
 
@@ -43,10 +45,10 @@
 5. **Evidence for catch-all or ambiguous domains:** learn the company's pattern from any publicly listed address on the same domain (press contacts, GitHub commit emails, conference talks), then apply it.
 6. **Confidence label:** `verified` (RCPT 250, not catch-all), `likely` (catch-all + pattern evidence), `unknown`. Only `verified` and `likely` are sendable, and the first sends go out slowly to protect the sender's domain.
 
-**Real-sample result (ran it on all 66 founders, 37 domains):**
-- All 37 domains have valid MX records.
-- Mail providers: **Google Workspace 29 domains (57 of 66 founders)**, Microsoft 365 2, Proofpoint 2, Mimecast 1, Zoho 1, other 2.
-- This matters because Google normally rejects unknown mailboxes at RCPT, so SMTP verification is informative for about 80% of this sample. Gateway-protected domains (Proofpoint, Mimecast) tend to accept everything and need pattern evidence instead.
+**Real-sample result (ran it on all 69 founders, 39 domains):**
+- All 39 domains have valid MX records.
+- Mail providers: **Google Workspace 30 domains (58 of 69 founders)**, Microsoft 365 3, Proofpoint 2, Mimecast 1, Zoho 1, other 2.
+- This matters because Google normally rejects unknown mailboxes at RCPT, so SMTP verification is informative for about 84% of the founders in this sample. Gateway-protected domains (Proofpoint, Mimecast) tend to accept everything and need pattern evidence instead.
 - I found a real edge case: **pattern collisions.** Zerodha's two co-founders share a surname, so `nkamath@zerodha.com` fits both. The pipeline only trusts patterns that are unique per person.
 - I couldn't run the SMTP step from my home connection because the ISP blocks outbound port 25, which is normal. The script is built for a small VPS that allows port 25.
 
@@ -115,7 +117,7 @@ Server-side (optional, offline)
 
 ## Limitations and trade-offs
 
-- **Database size:** 37 startups and 66 founders, skewed late-stage. I chose accuracy over volume. Founder facts are from public reporting and should be re-verified before sending real emails.
+- **Database size:** 39 startups and 69 founders. I chose accuracy over volume. Founder facts were checked against public reporting in December 2026, but people change roles, so a real product would re-check them before every campaign.
 - **CV parsing is dictionary-based:** fast, private and predictable, but it misses unknown colleges and companies (the user can add them in one click). An LLM extractor would generalise better. That was a deliberate trade-off for privacy and zero cost.
 - **SMTP verification isn't run from the browser:** browsers can't open port 25. It runs as a script, and I couldn't execute that step from a home connection.
 - **No real sending integration:** test mode uses Gmail compose links, so attachments are manual. Real sending would use Gmail OAuth with scheduled sends and reply detection.
