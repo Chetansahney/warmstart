@@ -15,7 +15,7 @@ Built for the Proofr founding-engineer assignment, using [Mapped](https://mpped.
 | 3 | **Profile** | Shows a founder's background, the company, why they rank for you, likely email addresses and a live MX (mail server) check. |
 | 4 | **Review & send** | A short email built only from shared facts. A truth-check flags any name or number that isn't in your profile or the founder's record. Optional **AI polish** runs an open-source LLM (Qwen2.5-1.5B) in your browser via WebGPU. **Test mode:** emails only go to your own address, through Gmail compose or your mail app. |
 | 5 | **Pipeline** | A board and a table: Drafted → Sent → Followed up → Replied → Call booked → Closed. Sending sets a follow-up reminder 4 days out. You can add notes per contact and export a CSV. |
-| — | **Startup database** | The 39 startups and 69 founders, plus the email-finding method and a live MX check of every domain. |
+| — | **Startup database** | The 43 startups and 78 founders, plus the email-finding method and a live MX check of every domain. |
 
 ## Run locally
 
@@ -41,7 +41,7 @@ node scripts/verify-emails.mjs --smtp --limit 5 --from probe@yourdomain.com
 React 19 + TypeScript + Vite + Tailwind v4, plus pdf.js (CV parsing), WebLLM (optional in-browser LLM) and Cloudflare DNS-over-HTTPS (MX checks). State lives in `localStorage`. There is no server.
 
 ```
-src/data/startups.json    hand-built database (39 startups, 69 founders)
+src/data/startups.json    hand-built database (43 startups, 78 founders)
 src/lib/extract.ts        CV -> facts (pdf.js + dictionaries)
 src/lib/normalize.ts      alias tables: "IITB" == "IIT Bombay" == "Indian Institute of Technology Bombay"
 src/lib/match.ts          explainable scoring

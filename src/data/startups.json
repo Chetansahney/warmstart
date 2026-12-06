@@ -823,6 +823,17 @@
         ],
         "location": "Gurugram",
         "bio": "McGill graduate and ex-Microsoft program manager who returned to India to found Lenskart."
+      },
+      {
+        "id": "amit-chaudhary",
+        "name": "Amit Chaudhary",
+        "role": "Co-founder",
+        "education": [
+          "BIT Mesra"
+        ],
+        "pastCompanies": [],
+        "location": "Gurugram",
+        "bio": "BIT Mesra IT graduate who co-founded Lenskart with Peyush Bansal in 2010 and led its operations and expansion."
       }
     ]
   },
@@ -1758,6 +1769,186 @@
         ],
         "location": "Bengaluru",
         "bio": "Part of Freshworks' founding team; co-founded Atomicwork and leads design."
+      }
+    ]
+  },
+  {
+    "id": "pixxel",
+    "name": "Pixxel",
+    "domain": "pixxel.space",
+    "city": "Bengaluru",
+    "founded": 2019,
+    "stage": "Growth",
+    "sectors": [
+      "climate",
+      "hardware",
+      "ai"
+    ],
+    "techTags": [
+      "python",
+      "embedded",
+      "computer vision",
+      "data"
+    ],
+    "oneLiner": "Builds hyperspectral imaging satellites and an Earth-observation data platform.",
+    "whyWorkHere": "Space hardware plus data platform, started by two BITS Pilani students; rare deep-tech ownership.",
+    "founders": [
+      {
+        "id": "awais-ahmed",
+        "name": "Awais Ahmed",
+        "role": "Co-founder & CEO",
+        "education": [
+          "BITS Pilani"
+        ],
+        "pastCompanies": [],
+        "location": "Bengaluru",
+        "bio": "Started Pixxel in 2019 while still a student at BITS Pilani, after the Hyperloop pod competition."
+      },
+      {
+        "id": "kshitij-khandelwal",
+        "name": "Kshitij Khandelwal",
+        "role": "Co-founder & CTO",
+        "education": [
+          "BITS Pilani"
+        ],
+        "pastCompanies": [],
+        "location": "Bengaluru",
+        "bio": "BITS Pilani engineer and Hyperloop team-mate of Awais; co-founded Pixxel and leads its technology."
+      }
+    ]
+  },
+  {
+    "id": "emergent",
+    "name": "Emergent",
+    "domain": "emergent.sh",
+    "city": "Bengaluru",
+    "founded": 2024,
+    "stage": "Growth",
+    "sectors": [
+      "ai",
+      "devtools"
+    ],
+    "techTags": [
+      "llm",
+      "python",
+      "typescript",
+      "backend",
+      "agents"
+    ],
+    "oneLiner": "AI agents that build and ship full-stack apps from a prompt.",
+    "whyWorkHere": "One of India's fastest-growing AI products, backed by Lightspeed and Google's AI Futures Fund.",
+    "founders": [
+      {
+        "id": "mukund-jha",
+        "name": "Mukund Jha",
+        "role": "Co-founder",
+        "education": [],
+        "pastCompanies": [
+          "Dunzo"
+        ],
+        "location": "Bengaluru",
+        "bio": "Dunzo co-founder who started Emergent with his brother Madhav."
+      },
+      {
+        "id": "madhav-jha",
+        "name": "Madhav Jha",
+        "role": "Co-founder",
+        "education": [],
+        "pastCompanies": [],
+        "location": "Bengaluru",
+        "bio": "Co-founded Emergent with his brother Mukund."
+      }
+    ]
+  },
+  {
+    "id": "codeant-ai",
+    "name": "CodeAnt AI",
+    "domain": "codeant.ai",
+    "city": "Bengaluru",
+    "founded": 2023,
+    "stage": "Early",
+    "sectors": [
+      "ai",
+      "devtools",
+      "b2b saas"
+    ],
+    "techTags": [
+      "llm",
+      "python",
+      "backend",
+      "security",
+      "developer experience"
+    ],
+    "oneLiner": "AI code review that catches bugs and security issues in pull requests.",
+    "whyWorkHere": "YC W24 devtools startup with a small team, so interns touch the core product.",
+    "founders": [
+      {
+        "id": "amartya-jha",
+        "name": "Amartya Jha",
+        "role": "Co-founder",
+        "education": [],
+        "pastCompanies": [
+          "ShareChat",
+          "Zeta",
+          "Airtel"
+        ],
+        "location": "Bengaluru",
+        "bio": "Scaled infrastructure at Zeta and ShareChat; met Chinmay at Entrepreneur First."
+      },
+      {
+        "id": "chinmay-bharti",
+        "name": "Chinmay Bharti",
+        "role": "Co-founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "pastCompanies": [],
+        "location": "Bengaluru",
+        "bio": "IIT Bombay graduate specialising in AI and a second-time founder."
+      }
+    ]
+  },
+  {
+    "id": "skyroot",
+    "name": "Skyroot Aerospace",
+    "domain": "skyroot.in",
+    "city": "Hyderabad",
+    "founded": 2018,
+    "stage": "Growth",
+    "sectors": [
+      "hardware"
+    ],
+    "techTags": [
+      "embedded",
+      "c++",
+      "simulation"
+    ],
+    "oneLiner": "Private orbital launch vehicles (the Vikram series).",
+    "whyWorkHere": "India's leading private rocket company, founded by ex-ISRO engineers.",
+    "founders": [
+      {
+        "id": "pawan-kumar-chandana",
+        "name": "Pawan Kumar Chandana",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "pastCompanies": [
+          "ISRO"
+        ],
+        "location": "Hyderabad",
+        "bio": "IIT Kharagpur mechanical engineer who left ISRO to co-found Skyroot in 2018."
+      },
+      {
+        "id": "naga-bharath-daka",
+        "name": "Naga Bharath Daka",
+        "role": "Co-founder & COO",
+        "education": [],
+        "pastCompanies": [
+          "ISRO"
+        ],
+        "location": "Hyderabad",
+        "bio": "Former flight computer engineer at ISRO who co-founded Skyroot with Pawan."
       }
     ]
   }
