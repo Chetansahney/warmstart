@@ -15,6 +15,26 @@ const SCHOOL_ALIASES: Record<string, string[]> = {
   'IIT Indore': ['iit indore', 'indian institute of technology indore'],
   'IIT Dhanbad': ['iit dhanbad', 'iit ism', 'ism dhanbad', 'indian institute of technology (ism) dhanbad'],
   'BITS Pilani': ['bits pilani', 'birla institute of technology and science', 'bits goa', 'bits hyderabad', 'bits, pilani'],
+  'BIT Mesra': ['bit mesra', 'birla institute of technology mesra', 'birla institute of technology, mesra'],
+  'IIIT Allahabad': ['iiit allahabad', 'iiita', 'indian institute of information technology allahabad'],
+  'NIT Calicut': ['nit calicut', 'nitc', 'national institute of technology calicut'],
+  'NIT Rourkela': ['nit rourkela', 'nitr', 'national institute of technology rourkela'],
+  'NIT Kurukshetra': ['nit kurukshetra', 'national institute of technology kurukshetra'],
+  'MNNIT Allahabad': ['mnnit', 'motilal nehru national institute of technology'],
+  'Jadavpur University': ['jadavpur'],
+  'Thapar Institute': ['thapar'],
+  'VJTI Mumbai': ['vjti', 'veermata jijabai'],
+  'COEP Pune': ['coep', 'college of engineering pune'],
+  'PEC Chandigarh': ['pec chandigarh', 'punjab engineering college'],
+  'IIT Patna': ['iit patna', 'indian institute of technology patna'],
+  'IIT Gandhinagar': ['iit gandhinagar', 'indian institute of technology gandhinagar'],
+  'IIT Ropar': ['iit ropar', 'indian institute of technology ropar'],
+  'IIT Mandi': ['iit mandi', 'indian institute of technology mandi'],
+  'IIT Jodhpur': ['iit jodhpur', 'indian institute of technology jodhpur'],
+  'Amity University': ['amity university'],
+  'LPU': ['lovely professional university', 'lpu'],
+  'IIM Lucknow': ['iiml', 'iim lucknow', 'indian institute of management lucknow'],
+  'IIM Kozhikode': ['iimk', 'iim kozhikode', 'indian institute of management kozhikode'],
   'NIT Surathkal': ['nit surathkal', 'nitk', 'national institute of technology karnataka'],
   'NIT Trichy': ['nit trichy', 'nitt', 'national institute of technology tiruchirappalli'],
   'NIT Warangal': ['nit warangal', 'nitw', 'national institute of technology warangal'],
@@ -53,7 +73,7 @@ const COMPANY_ALIASES: Record<string, string[]> = {
   Google: ['google', 'alphabet', 'deepmind'],
   Microsoft: ['microsoft', 'msft'],
   'Microsoft Research': ['microsoft research', 'msr india', 'msr'],
-  Amazon: ['amazon', 'aws'],
+  Amazon: ['amazon'],
   Flipkart: ['flipkart'],
   Myntra: ['myntra'],
   Yahoo: ['yahoo'],
@@ -100,13 +120,13 @@ export const SKILLS = [
 export const SECTOR_KEYWORDS: Record<string, string[]> = {
   fintech: ['fintech', 'payments', 'banking', 'upi', 'lending', 'credit', 'finance', 'trading', 'investing'],
   ai: ['ai', 'artificial intelligence', 'llm', 'genai', 'generative', 'machine learning', 'ml', 'nlp', 'agents'],
-  devtools: ['devtools', 'developer tools', 'api', 'sdk', 'open source', 'infrastructure'],
-  'b2b saas': ['saas', 'b2b', 'enterprise'],
-  consumer: ['consumer', 'b2c', 'social', 'app'],
-  'quick commerce': ['quick commerce', 'q-commerce', 'grocery', 'delivery'],
+  devtools: ['devtools', 'developer tools', 'developer platform', 'sdk', 'open source', 'open-source', 'infrastructure'],
+  'b2b saas': ['saas', 'b2b', 'enterprise software'],
+  consumer: ['consumer', 'b2c', 'social media', 'social network'],
+  'quick commerce': ['quick commerce', 'q-commerce', 'grocery delivery', 'instant delivery'],
   'e-commerce': ['e-commerce', 'ecommerce', 'marketplace', 'retail'],
-  edtech: ['edtech', 'education', 'learning', 'teaching'],
-  health: ['health', 'healthtech', 'fitness', 'medical'],
+  edtech: ['edtech', 'education technology', 'e-learning', 'online learning', 'teaching'],
+  health: ['healthtech', 'healthcare', 'health tech', 'fitness', 'medical', 'hospital'],
   ev: ['ev', 'electric vehicle', 'mobility', 'climate', 'energy'],
   d2c: ['d2c', 'brand', 'beauty'],
   bharat: ['bharat', 'tier-2', 'vernacular', 'indic', 'rural'],
@@ -141,7 +161,7 @@ export function findAll(text: string, kind: 'school' | 'company'): string[] {
 }
 
 export function findSkills(text: string): string[] {
-  const t = ` ${text.toLowerCase().replace(/[,;|/()•·]/g, ' ')} `
+  const t = ` ${text.toLowerCase().replace(/[,;:|/()•·]/g, ' ').replace(/\.(?=\s|$)/g, ' ')} `
   const out = new Set<string>()
   for (const s of SKILLS) {
     const esc = s.replace(/[.+#]/g, (c) => `\\${c}`)
