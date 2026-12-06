@@ -67,9 +67,9 @@ export default function Pipeline() {
       )}
 
       {view === 'board' ? (
-        <div className="grid gap-3 overflow-x-auto pb-2 md:grid-cols-3 xl:grid-cols-6">
+        <div className="grid grid-cols-[repeat(6,minmax(160px,1fr))] gap-3 overflow-x-auto pb-2">
           {COLUMNS.map((col) => (
-            <div key={col} className="min-w-52 rounded-xl bg-stone-100/70 p-2">
+            <div key={col} className="min-w-0 rounded-xl bg-stone-100/70 p-2">
               <div className="mb-2 flex items-center justify-between px-1.5 text-xs font-semibold uppercase tracking-wide text-stone-500">
                 {STATUS_META[col].label}<span>{count(col)}</span>
               </div>
@@ -81,7 +81,7 @@ export default function Pipeline() {
                       <div className="min-w-0"><div className="truncate text-sm font-medium">{p!.name}</div><div className="truncate text-xs text-stone-500">{p!.startup.name}</div></div>
                     </div>
                     {o.followUpAt && <div className="mt-2 text-[11px] text-stone-500">Follow up {fmt(o.followUpAt)}</div>}
-                    <select className="input mt-2 py-1 text-xs" value={o.status} onChange={(e) => dispatch({ type: 'setStatus', personId: id, status: e.target.value as Status })}>
+                    <select className="input mt-2 w-full py-1 text-xs" value={o.status} onChange={(e) => dispatch({ type: 'setStatus', personId: id, status: e.target.value as Status })}>
                       {COLUMNS.map((c) => <option key={c} value={c}>{STATUS_META[c].label}</option>)}
                     </select>
                   </div>
