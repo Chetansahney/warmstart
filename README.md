@@ -4,7 +4,11 @@ A cold-emailing tool for reaching founders of Indian startups. You add your back
 
 Built for the Proofr founding-engineer assignment, using [Mapped](https://mpped.com) as the reference. Unlike Mapped (investment banking), this tool works from my own hand-built database of Indian startups.
 
+**Live:** https://warmstart-six.vercel.app (click **Load demo profile** on Step 1, or upload your own CV).
+
 **Cost to run: ₹0.** No API keys, no backend, no paid services. Everything runs in the browser.
+
+![Ranked founders, each point of score explained by a named reason](docs/screenshots/2-people.jpg)
 
 ## The flow
 
@@ -16,6 +20,16 @@ Built for the Proofr founding-engineer assignment, using [Mapped](https://mpped.
 | 4 | **Review & send** | A short email built only from shared facts. A truth-check flags any name or number that isn't in your profile or the founder's record. Optional **AI polish** runs an open-source LLM (Qwen2.5-1.5B) in your browser via WebGPU. **Test mode:** emails only go to your own address, through Gmail compose or your mail app. |
 | 5 | **Pipeline** | A board and a table: Drafted → Sent → Followed up → Replied → Call booked → Closed. Sending sets a follow-up reminder 4 days out. You can add notes per contact and export a CSV. |
 | — | **Startup database** | The 43 startups and 78 founders, plus the email-finding method and a live MX check of every domain. |
+
+### Screenshots (demo profile)
+
+| Your background | Review & send |
+|---|---|
+| ![Step 1: CV upload and the facts Warmstart read](docs/screenshots/1-background.jpg) | ![Step 3: a draft built from shared facts, sent to your own address in test mode](docs/screenshots/3-compose.jpg) |
+| **Grounded on + truth-check** | **Pipeline** |
+| ![Every name and number traces back to a known fact](docs/screenshots/4-grounded.jpg) | ![Board from Drafted to Closed, with reply rate and follow-ups](docs/screenshots/5-pipeline.jpg) |
+
+![Startup database with the email-finding method](docs/screenshots/6-database.jpg)
 
 ## Run locally
 
